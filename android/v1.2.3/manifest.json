@@ -1,0 +1,16 @@
+{
+  "appName": "Faheemly",
+  "packageId": "com.faheemly.mobile",
+  "versionName": "1.2.3",
+  "versionCode": 12,
+  "minSdk": 24,
+  "targetSdk": 34,
+  "filename": "faheemly-android-v1.2.3.apk",
+  "sizeBytes": 23676234,
+  "sha256": "f5bf570ed8faefab75ed402ef29747d4f69491138860213a193272ddd1e367d3",
+  "certificateSha256": "a3632ba4f9d67b0d1d472f79a85541746fb8abd8ba7139ea58f6b3ade511ef56",
+  "buildCommit": "0650a2e0",
+  "apiBaseUrl": "https://www.faheemly.com/api",
+  "releaseChannel": "production",
+  "status": "available"
+}
