@@ -1,0 +1,13 @@
+{
+  "packageId": "com.faheemly.mobile",
+  "appName": "Faheemly",
+  "versionName": "1.2.6",
+  "versionCode": 15,
+  "fileName": "faheemly-android-v1.2.6.apk",
+  "fileSize": 25744390,
+  "sha256": "8ba33cc254b2c40b247015377852cfb665f8ac118280b2274054310841672b0b",
+  "releaseDate": "2026-08-22",
+  "status": "stable",
+  "signingStatus": "production_verified",
+  "storageProvider": "github_public_repository"
+}
