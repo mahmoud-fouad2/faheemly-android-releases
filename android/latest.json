@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "versionCode": 22,
-  "fileName": "faheemly-v1.4.0.apk",
-  "fileSizeBytes": 27324652,
-  "sha256": "8c7516b969ed1c6dc28095ca542070aa9ca3e55bbbd397e359909d8b0e90ab91",
-  "downloadUrl": "https://github.com/mahmoud-fouad2/faheemly-android-releases/raw/main/android/v1.4.0/faheemly-v1.4.0.apk",
-  "publishedAt": "2026-12-23T20:09:09Z",
-  "sourceCommit": "eddeda46a2a970df5d271353260c3f86ea9bc381",
-  "easBuildId": "bd259433-560b-4afd-aab7-a6d436d09f52"
+  "version": "1.4.1",
+  "versionCode": 23,
+  "fileName": "faheemly-v1.4.1.apk",
+  "fileSizeBytes": 27325172,
+  "sha256": "5effeebc828bebb6f7e605f8d3d9fb084a8dafb43270c4a0e974a936fdf1c267",
+  "downloadUrl": "https://github.com/mahmoud-fouad2/faheemly-android-releases/raw/main/android/v1.4.1/faheemly-v1.4.1.apk",
+  "publishedAt": "2026-12-23T21:19:25Z",
+  "sourceCommit": "90fb02b20143c09d2db79846fda1f03387f65337",
+  "easBuildId": "f1b7b9cf-3d2b-46fa-a4ea-9e20b7427999"
 }
